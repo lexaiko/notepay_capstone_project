@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+dist/
+.env.local
+
+# Model & data (besar, simpan di Google Drive / HF Hub)
+models/
+data/
+*.pt
+*.keras
+*.h5
+runs/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

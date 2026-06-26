@@ -1,0 +1,9 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXT_PUBLIC_API_URL":    "https://notepay-backend.vercel.app/api/v1",
+    "NEXT_PUBLIC_HF_API_URL": "https://NeoCode77-notepay-api.hf.space"
+  }
+}
